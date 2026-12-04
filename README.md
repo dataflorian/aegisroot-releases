@@ -15,3 +15,10 @@ cannot switch them off.
 
 Check the download: its SHA256 is in `AegisRoot-Bedrock-Setup.exe.sha256`
 (`Get-FileHash .\AegisRoot-Bedrock-Setup.exe`).
+
+## Remove
+
+Before the seal, the installer's *Abort* button removes everything. If that fails (or the PC has no internet after an
+install), download **Remove-Bedrock.cmd** on any working PC, copy it over on a USB stick, double-click it and sign in
+with an administrator when Windows asks. It puts the accounts back, removes every protection layer, deletes the Bedrock
+folders and checks the internet. Restart afterwards. SmartScreen may warn: *More info* > *Run anyway*.
