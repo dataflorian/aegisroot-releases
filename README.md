@@ -75,7 +75,7 @@ Check the download: its SHA256 is in `AegisRoot-Bedrock-Setup.exe.sha256` (`Get-
 ### 8. Window title guard and strike lock-out
 - In every signed-in session, once a second, the title of the window in front is checked against the NSFW term list (only when it changes; no screenshots, nothing about the screen is stored).
 - **A hit closes it**: in Chrome the tab (Ctrl+W), in any other program the window.
-- **Strike lock-out: 3 closes within 10 minutes lock the PC for 30 minutes.** The account is sent to the lock screen and locked again every second until the 30 minutes are over, also after signing out or restarting.
+- **Strike lock-out: 3 closes within 10 minutes lock the PC for 10 minutes.** The account is sent to the lock screen and locked again every second until the 10 minutes are over, also after signing out or restarting.
 - Rules:
   - A second try on the same stubborn window is not a new strike.
   - Titles with *addiction*, *nofap* or *recovery* stay open; the word *nsfw* alone does not count.
